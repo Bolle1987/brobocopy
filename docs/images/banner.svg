@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="160" viewBox="0 0 800 160">
+<rect width="800" height="160" rx="16" fill="#2E2D36"/>
+<g transform="translate(98.00,-29.05) scale(2.0194)"><g transform="translate(15.39 15.39) scale(0.715)"><path d="M34,23L34,65" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" fill="none" />
+  <path d="M63.39,82.66A20,20 0 1 1 63.39,47.34" stroke="#5F9DFF" stroke-width="10" fill="none" />
+  <path d="M65.18,48.42A20,20 0 0 1 65.18,81.58" stroke="#FFFFFF" stroke-width="10" fill="none" />
+</g></g>
+<text x="276.4" y="102.4" fill="#FFFFFF" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="64" font-weight="700">bRoboCopy</text>
+</svg>
